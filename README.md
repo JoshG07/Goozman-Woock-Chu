@@ -56,13 +56,14 @@ Data source: [Calflora Database](https://www.calflora.org/entry/observ.html)
 
 
 ## Our Analysis:
-1. Downloaded and cleaned Calflora and CAL Fire datasets by renaming and removing unnecessary columns, adding spatial features to the tables, checking for duplicate data, and removing missing values.
-2. Performed a spatial join on the cleaned dataset and conducted a data quality audit, resulting in preliminary plots and tables of invasive species observations in prescribed burn areas.
-3. Run linear regression analysis on invasive species presence from 2016 to 2026 for burned and unburned areas
-4. Conducted a sample t-test on linear regression slopes assess if there is a difference between invasive species presence in prescribed burn areas and non-prescribed burn areas
+1. Downloaded and cleaned Calflora and CAL Fire datasets by renaming and removing unnecessary columns, adding spatial features to the tables, checking for duplicate data, removing missing values and filtered to California and to burns from 2017 to 2025.
+2. Performed a spatial join on the cleaned datasets, kept observations within one year before or after a burn, and conducted a data quality audit, resulting in preliminary plots and tables of invasive species observations in prescribed burn areas.
+3. Ran linear regression analysis on invasive species presence from 2016 to 2026 for burned and unburned areas.
+4. Conducted a two sample t-test on linear regression slopes to assess if there is a difference between invasive species presence in prescribed burn areas and non-prescribed burn areas.
 5. Conducted a second two sample t-test on changes in invasive species observations before and after a single burn site and a repeated burn site
-6. Developed specific plots and tables, such as a map of invasive species found before and after prescribed burns from our cleaned datasets to answer our research questions.
-7. Generated a dashboard using the plots, tables, and figures from before while adding interactive components.
+6. A burn was counted as repeated if an earlier burn, at least 180 days before, covered at least 50% of its area.
+7. Developed specific plots and tables, such as a map of invasive species found before and after prescribed burns from our cleaned datasets to answer our research questions.
+8. Generated a dashboard using the plots, tables, and figures from before while adding interactive components.
 
 ## Dashboard:
 Access the published dahboard via this link: https://01a1e7b3-3067-2588-4183-5095949cf0a3.share.connect.posit.cloud  
