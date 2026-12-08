@@ -4,7 +4,7 @@
 https://publish.data.ca.gov/dataset/california-fire-perimeters-all/resource/70f369d6-f112-4a4a-b580-470f844140c5 (we downloaded the Zip File Geodatabase of California Fire Perimeters through the California Open Data Portal)
 
 ### CalFlora Plants Species Dataset:
-Full dataset: https://www.inaturalist.org/projects/imapinvasives-usa-and-canada-invasive-species ](https://www.calflora.org/entry/observ.html (we downloaded non-native from January 1, 2016 to November 1, 2026 through their open observation data portal)
+https://www.calflora.org/entry/observ.html (we downloaded observations of non-native plants in California from January 1, 2016 to November 1, 2026 through Calflora's observation search)
 
 ### Spatial and Temporal Coverage:
 The Prescribed Fire dataset includes prescribed fires across all of California from 1900 to 2025
