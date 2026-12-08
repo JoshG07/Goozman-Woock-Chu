@@ -37,8 +37,10 @@ Data source: [CalFire File Geodatabase](https://publish.data.ca.gov/dataset/cali
 
 
 ### Invasive Flora Species Data(Calflora):
+Data source: [Calflora Database](https://www.calflora.org/entry/observ.html)
 *Each row represents one observation of an invasive species on Calflora in the state of California.*
 ​
+
 | Variable Name | Description | Units |
 | --- | --- | --- |
 | id | Unique identification code for each observation | text |
