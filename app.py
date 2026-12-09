@@ -139,6 +139,7 @@ app_ui = ui.page_sidebar(
             ui.card_header("Changes in Invasive Species in Response to Single and Repeated Burns"),
             ui.output_plot("burn_history_plot", height="500px"),
             ui.p(
+                "Each point on the plot represents one prescribed burn site."
                 "A t-test was conducted comparing invasive species trends in areas after "
                 "a single prescribed burn versus repeated prescribed burns. The results "
                 "were not statistically significant (p = 0.212)."
