@@ -65,4 +65,4 @@ Data source: [Calflora Database](https://www.calflora.org/entry/observ.html)
 7. Generated a dashboard using the plots, tables, and figures from before while adding interactive components.
 
 ## Dashboard:
-Access the published dashboard via this link: https://01a1e7b3-3067-2588-4183-5095949cf0a3.share.connect.posit.cloud  
+Access the published dashboard via this link: https://01a25c5a-aca8-5660-81de-d4aa86200565.share.connect.posit.cloud/  
